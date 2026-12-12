@@ -69,7 +69,7 @@
     </model>
 
     <!-- Narrow passage partition & pallets -->
-    <model name="pallet_1"><static>true</static><pose>0.8 0.0 0.35 0 0 0</pose>
+    <model name="pallet_1"><static>true</static><pose>1.6 1.2 0.35 0 0 0</pose>
       <link name="l"><collision name="c"><geometry><box><size>0.9 0.9 0.7</size></box></geometry></collision>
       <visual name="v"><geometry><box><size>0.9 0.9 0.7</size></box></geometry><material><ambient>0.75 0.5 0.25 1</ambient><diffuse>0.75 0.5 0.25 1</diffuse></material></visual></link>
     </model>
