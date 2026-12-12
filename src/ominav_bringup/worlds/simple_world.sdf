@@ -1,8 +1,13 @@
 <?xml version="1.0" ?>
 <sdf version="1.9">
   <world name="simple_world">
+    <gui fullscreen="0">
+      <camera name="user_camera">
+        <pose>-2.6 -1.6 1.8 0 0.52 0.55</pose>
+      </camera>
+    </gui>
     <physics name="1ms" type="ignored">
-      <max_step_size>0.002</max_step_size>
+      <max_step_size>0.004</max_step_size>
       <real_time_factor>1.0</real_time_factor>
     </physics>
 
