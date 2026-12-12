@@ -35,8 +35,15 @@ Visualization Manager:
       Topic:
         Value: /map
       Value: true
+    - Class: rviz_default_plugins/Path
+      Name: GlobalPlan
+      Enabled: true
+      Color: 0; 255; 0
+      Topic:
+        Value: /plan
+      Value: true
   Global Options:
-    Fixed Frame: odom
+    Fixed Frame: map
     Frame Rate: 30
   Name: root
   Tools:
@@ -45,12 +52,10 @@ Visualization Manager:
     - Class: rviz_default_plugins/SetInitialPose
       Topic:
         Value: /initialpose
-    - Class: rviz_default_plugins/SetGoal
-      Topic:
-        Value: /goal_pose
+    - Class: nav2_rviz_plugins/GoalTool
   Views:
     Current:
       Class: rviz_default_plugins/Orbit
-      Distance: 6.0
+      Distance: 8.0
       Pitch: 0.7
       Yaw: 0.8
