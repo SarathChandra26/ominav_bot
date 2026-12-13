@@ -1,7 +1,7 @@
 import os
 from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
-from launch.actions import DeclareLaunchArgument, IncludeLaunchDescription, OpaqueFunction
+from launch.actions import DeclareLaunchArgument, IncludeLaunchDescription, OpaqueFunction, SetEnvironmentVariable
 from launch.conditions import IfCondition
 from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch.substitutions import Command, LaunchConfiguration
@@ -27,6 +27,8 @@ def launch_setup(context, *args, **kwargs):
     bridge_tf_cfg = os.path.join(bringup_share, 'config', 'bridge_tf.yaml')
     rviz_cfg = os.path.join(desc_share, 'rviz', 'ominav.rviz')
 
+    models_path = os.path.join(bringup_share, 'models')
+    set_gz_res = SetEnvironmentVariable('GZ_SIM_RESOURCE_PATH', models_path)
     gz_args = f'-r -s {world_path}' if headless else f'-r {world_path}'
 
     robot_description = ParameterValue(Command(['xacro ', xacro_file]), value_type=str)
@@ -82,7 +84,7 @@ def launch_setup(context, *args, **kwargs):
         output='screen',
     )
 
-    return [gz_sim, rsp, spawn, bridge, bridge_tf, rviz]
+    return [set_gz_res, gz_sim, rsp, bridge, bridge_tf, rviz]
 
 
 def generate_launch_description():

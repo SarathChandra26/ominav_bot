@@ -132,7 +132,20 @@ Visualization Manager:
       Tree:
         map:
           odom:
-            {}
+            base_footprint:
+              base_link:
+                camera_link:
+                  {}
+                caster_wheel_link:
+                  {}
+                imu_link:
+                  {}
+                laser_frame:
+                  {}
+                left_wheel_link:
+                  {}
+                right_wheel_link:
+                  {}
       Update Interval: 0
       Value: true
     - Alpha: 1
@@ -255,7 +268,7 @@ Visualization Manager:
   Views:
     Current:
       Class: rviz_default_plugins/Orbit
-      Distance: 8
+      Distance: 16.572416305541992
       Enable Stereo Rendering:
         Stereo Eye Separation: 0.05999999865889549
         Stereo Focal Distance: 1
@@ -270,10 +283,10 @@ Visualization Manager:
       Invert Z Axis: false
       Name: Current View
       Near Clip Distance: 0.009999999776482582
-      Pitch: 0.7199997901916504
+      Pitch: 1.4499996900558472
       Target Frame: <Fixed Frame>
       Value: Orbit (rviz_default_plugins)
-      Yaw: 5.840000152587891
+      Yaw: 5.580000400543213
     Saved: ~
 Window Geometry:
   Displays:
@@ -285,5 +298,5 @@ Window Geometry:
   Views:
     collapsed: false
   Width: 1908
-  X: 0
-  Y: 0
+  X: -32
+  Y: -32

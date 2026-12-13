@@ -118,5 +118,10 @@
         </visual>
       </link>
     </model>
+    <include>
+      <uri>model://ominav_bot</uri>
+      <name>ominav_bot</name>
+      <pose>0.0 0.0 0.02 0 0 0</pose>
+    </include>
   </world>
 </sdf>

@@ -310,4 +310,19 @@
     </sensor>
   </gazebo>
 
+
+  <gazebo reference="base_link">
+    <material>
+      <ambient>0.10 0.35 0.75 1</ambient>
+      <diffuse>0.15 0.45 0.85 1</diffuse>
+      <specular>0.3 0.3 0.3 1</specular>
+    </material>
+  </gazebo>
+  <gazebo reference="laser_frame">
+    <material>
+      <ambient>0.95 0.45 0.05 1</ambient>
+      <diffuse>0.95 0.45 0.05 1</diffuse>
+    </material>
+  </gazebo>
+
 </robot>

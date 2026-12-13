@@ -86,5 +86,10 @@
       <link name="l"><collision name="c"><geometry><cylinder><radius>0.35</radius><length>1.2</length></cylinder></geometry></collision>
       <visual name="v"><geometry><cylinder><radius>0.35</radius><length>1.2</length></cylinder></geometry><material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual></link>
     </model>
+    <include>
+      <uri>model://ominav_bot</uri>
+      <name>ominav_bot</name>
+      <pose>0.0 0.0 0.02 0 0 0</pose>
+    </include>
   </world>
 </sdf>
